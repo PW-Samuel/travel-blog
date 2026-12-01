@@ -1,53 +1,20 @@
 @media (max-width: 1439px) {
 
     .hero-desktop-text {
+        gap: 1.67vw;
         max-width: 23%;
     }
 
     .hero-desktop-text h1 {
-        font-size: 56px;
+        font-size: 4.44vw;
     }
 
     .hero-desktop-text p {
-        font-size: 22px;
-    }
-}
-
-@media (max-width: 1280px) {
-
-    .hero-desktop-text {
-        gap: 16px;
-    }
-
-    .hero-desktop-text h1 {
-        font-size: 44px;
-    }
-
-    .hero-desktop-text p {
-        font-size: 18px;
+        font-size: max(16px, 1.67vw);
     }
 }
 
 @media (max-width: 1024px) {
-
-    .hero-desktop-text {
-        top: 18%;
-        gap: 12px;
-        max-width: 26%;
-    }
-
-    .hero-desktop-text h1 {
-        font-size: 36px;
-    }
-
-    .hero-desktop-text p {
-        font-size: 16px;
-    }
-
-    .hero-desktop-circle {
-        left: 34%;
-        width: 10%;
-    }
 
     .main-index {
         margin: 80px 40px 0;
@@ -71,7 +38,16 @@
     }
 
     .hero-desktop-text {
+        gap: 2.4vw;
         max-width: 36%;
+    }
+
+    .hero-desktop-text h1 {
+        font-size: 6.3vw;
+    }
+
+    .hero-desktop-text p {
+        font-size: max(16px, 2.4vw);
     }
 
     .hero-desktop-circle {
