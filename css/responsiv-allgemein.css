@@ -74,6 +74,56 @@
     display: none;
 }
 
+@media (max-width: 800px) {
+
+    .footer-box .footer-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        padding: 30px 24px;
+        background-color: var(--color-green);
+        box-sizing: border-box;
+    }
+
+    .footer-box .footer-left {
+        display: flex;
+        flex-direction: column-reverse;
+        gap: 8px;
+    }
+
+    .footer-box .footer-links ul {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        margin: 0;
+        padding: 0;
+        list-style-type: none;
+    }
+
+    .footer-box .footer-left p,
+    .footer-box .footer-links a {
+        margin: 0;
+        color: #ffffff;
+        font-size: 16px;
+    }
+
+    .footer-box .footer-copyright {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+    }
+
+    .footer-box .footer-socials {
+        display: flex;
+        gap: 12px;
+    }
+
+    .footer-box .footer-socials img {
+        width: 24px;
+        height: 24px;
+    }
+}
+
 @media (max-width: 600px) {
 
     .mobile-nav {
@@ -126,53 +176,6 @@
     .header-logo img {
         max-width: 100%;
         height: auto;
-    }
-
-    .footer-box .footer-content {
-        display: flex;
-        justify-content: space-between;
-        align-items: flex-end;
-        padding: 30px 24px;
-        background-color: var(--color-green);
-        box-sizing: border-box;
-    }
-
-    .footer-box .footer-left {
-        display: flex;
-        flex-direction: column-reverse;
-        gap: 8px;
-    }
-
-    .footer-box .footer-links ul {
-        display: flex;
-        flex-direction: column;
-        gap: 8px;
-        margin: 0;
-        padding: 0;
-        list-style-type: none;
-    }
-
-    .footer-box .footer-left p,
-    .footer-box .footer-links a {
-        margin: 0;
-        color: #ffffff;
-        font-size: 16px;
-    }
-
-    .footer-box .footer-copyright {
-        display: flex;
-        align-items: center;
-        gap: 4px;
-    }
-
-    .footer-box .footer-socials {
-        display: flex;
-        gap: 12px;
-    }
-
-    .footer-box .footer-socials img {
-        width: 24px;
-        height: 24px;
     }
 
     .header-text-container,
