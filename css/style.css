@@ -233,3 +233,13 @@
     font-weight: 600;
     color: #54370D;
 }
+
+.beach-list td,
+.pro-tips-table td {
+    vertical-align: top;
+}
+
+.beach-list td:first-child,
+.pro-tips-table td:first-child {
+    padding-right: 8px;
+}

@@ -1,3 +1,15 @@
+@media (max-width: 1240px) {
+
+    .article-content section {
+        padding: 0 24px;
+    }
+
+    .video-image {
+        height: auto;
+        aspect-ratio: 16 / 9;
+    }
+}
+
 @media (max-width: 600px) {
 
     .article-content {

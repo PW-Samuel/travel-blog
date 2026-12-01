@@ -1,3 +1,23 @@
+@media (max-width: 1024px) {
+
+    .beach-list {
+        margin-left: 24px;
+        margin-right: 24px;
+    }
+}
+
+@media (max-width: 860px) {
+
+    .beach-carousel img {
+        width: 140px;
+        height: 210px;
+    }
+
+    .beach-carousel img:not(:first-child) {
+        margin-left: -40px;
+    }
+}
+
 @media (max-width: 600px) {
 
     .beach-list {
