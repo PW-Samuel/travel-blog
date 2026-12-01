@@ -45,7 +45,8 @@
     }
 
     .hero-desktop-circle {
-        display: none;
+        left: 34%;
+        width: 10%;
     }
 
     .main-index {
@@ -59,18 +60,24 @@
 
 @media (max-width: 800px) {
 
+    .hero-desktop-photo {
+        aspect-ratio: 2 / 1;
+        object-fit: cover;
+        object-position: right;
+    }
+
+    .hero-desktop-shape {
+        width: 64%;
+    }
+
     .hero-desktop-text {
-        position: static;
-        max-width: none;
-        padding: 24px 40px 0;
+        max-width: 36%;
     }
 
-    .hero-desktop-text h1 {
-        font-size: 40px;
-    }
-
-    .hero-desktop-text p {
-        font-size: 18px;
+    .hero-desktop-circle {
+        top: 50%;
+        left: 46%;
+        width: 14%;
     }
 }
 
